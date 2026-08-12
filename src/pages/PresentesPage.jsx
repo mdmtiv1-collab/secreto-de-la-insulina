@@ -5,29 +5,29 @@ import { Download, FileText } from 'lucide-react';
 export function PresentesPage() {
   const bonusPDFs = [
     {
-      titulo: 'Suero de la Delgadez — Tés',
-      descricao: 'La receta completa de los tés',
-      arquivo: '/presentes/soro-da-magreza-chas.pdf',
+      titulo: 'Guía Completa — 8 Tés Funcionales',
+      descricao: 'La receta completa de los tés funcionales',
+      arquivo: '/presentes/Guia-Completa-8-Tes-Funcionales-ES.pdf',
     },
     {
-      titulo: '20 Shakes Adelgazantes',
+      titulo: '20 Batidos para Adelgazar',
       descricao: 'Batidos prácticos para el día a día',
-      arquivo: '/presentes/shakes-emagrecedores.pdf',
+      arquivo: '/presentes/20-Batidos-para-Adelgazar-ES.pdf',
     },
     {
       titulo: '20 Recetas Detox',
       descricao: 'Para deshinchar y desintoxicar',
-      arquivo: '/presentes/receitas-detox.pdf',
+      arquivo: '/presentes/20-Recetas-Detox-ES.pdf',
     },
     {
-      titulo: '40 Postres',
-      descricao: 'Que aceleran el metabolismo',
-      arquivo: '/presentes/sobremesas-metabolismo.pdf',
+      titulo: '40 Postres que Aceleran el Metabolismo',
+      descricao: 'Postres deliciosos que aceleran el metabolismo',
+      arquivo: '/presentes/40-Postres-que-Aceleran-el-Metabolismo-ES.pdf',
     },
     {
       titulo: 'Consejos para Acelerar Resultados',
-      descricao: 'Acelera tus resultados',
-      arquivo: '/presentes/dicas-acelerar-resultado.pdf',
+      descricao: 'Acelera tus resultados de forma práctica',
+      arquivo: '/presentes/Consejos-para-Acelerar-Resultados-ES.pdf',
     },
   ];
 
